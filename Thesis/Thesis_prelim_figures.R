@@ -207,8 +207,8 @@ if (has_ne) {
   belgium <- st_as_sf(maps::map("world", "Belgium", plot = FALSE, fill = TRUE))
 }
 (map_belgium <- ggplot() +
-  geom_sf(data = belgium, fill = "#E9EEE4", colour = "#5B6A62", linewidth = 0.3) +
-  geom_sf(data = study_bbox, fill = NA, colour = "#C0392B", linewidth = 0.9) +
+  geom_sf(data = belgium, fill = "palegreen3", colour = "lightgreen", linewidth = 0.3, alpha = 0.3) +
+  geom_sf(data = study_bbox, fill = NA, colour = "orchid3", linewidth = 1) +
   theme_void() +
   theme(panel.background = element_rect(fill = "white", colour = "#5B6A62")))
 
