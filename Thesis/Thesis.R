@@ -136,3 +136,6 @@ ggsave("Plots/map1a.jpg", map_of_219, width = 8, height = 6)
 (figure1ab <- map_of_219 + map_of_219_vegtype + plot_annotation(tag_levels = "a") &
     theme(plot.tag = element_text(face = "bold")))
 ggsave("Plots/figure1ab.jpg", figure1ab, width = 12, height = 8)
+
+#Progress presentation ----
+
